@@ -1,5 +1,18 @@
 [
   {
+    "slug": "lanyu-dive",
+    "title": "蘭嶼:八代灣沉船、雙獅岩與東清灣,海況與船班限制",
+    "category": "spot",
+    "date": "2026-11-30",
+    "summary": "蘭嶼，這座被黑潮擁抱的島嶼，以其原始的自然風貌與豐富的海洋生態，成為許多潛水人夢寐以求的潛水天堂。這裡不僅有著清澈的海水與多樣的魚群，更有獨特的達悟族（雅美族）",
+    "words": 2477,
+    "spots": [
+      "lanyu"
+    ],
+    "cover": "assets/covers/lanyu-dive.svg",
+    "legacy": false
+  },
+  {
     "slug": "buddy-check",
     "title": "潛伴制度:下水前互檢、水下手勢與走散時的標準處理",
     "category": "safety",

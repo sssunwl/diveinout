@@ -1,52 +1,12 @@
 {
-  "week_of": "2026-11-23",
-  "updated": "2026-11-23",
+  "week_of": "2026-11-30",
+  "updated": "2026-11-30",
   "items": [
     {
-      "title": "DEMA 2026 潛水電腦錶新訊：Suunto 與 Shearwater 更新功能",
-      "summary": "潛水電腦錶品牌 Suunto 為 Nautic 系列新增免減壓極限 (NDL) 和減壓計畫功能，並加入循環式呼吸器 (CCR) 模式；Shearwater 則更新了 Perdix 3。這些更新提升了潛水安全規劃的精準度與使用者體驗。",
-      "source_name": "ScubaDiverLife",
-      "source_url": "https://scubadiverlife.com/",
-      "category": "本週情報",
-      "emoji": "🌊"
-    },
-    {
-      "title": "SS United States 沉船成為佛羅里達州新人工礁",
-      "summary": "長達 990 英尺的 SS United States 已在佛羅里達州德斯坦外海沉沒，成為全球最大的人工礁。這將為潛水員提供新的探索點，並對海洋生態帶來影響。",
-      "source_name": "ScubaDiverLife",
-      "source_url": "https://scubadiverlife.com/",
-      "category": "本週情報",
-      "emoji": "🌊"
-    },
-    {
-      "title": "Insta360 潛水攝影納入 PADI 課程",
-      "summary": "360 度影像技術的領導者 Insta360 正式被整合到 PADI 潛水課程中。這項創新可能使 360 影像成為海洋調查的新工具，並改變潛水攝影教學方式。",
-      "source_name": "BlueTrend 藍色脈動",
-      "source_url": "https://bluetrend.media/",
-      "category": "本週情報",
-      "emoji": "🌊"
-    },
-    {
-      "title": "小琉球漁船與自由潛水員衝突頻傳，協會呼籲加強航行警戒",
-      "summary": "小琉球海域發生百噸漁船逼近自由潛水團體的驚險事件。自由潛水發展協會已發聲明，呼籲航行船隻務必提高警戒，與潛水活動保持安全距離，並履行避碰義務。",
+      "title": "",
+      "summary": "1. 自閉症兒童潛水療癒體驗：易潛雜誌報導，潛水不僅是運動，更如溫柔紐帶，串聯起與自閉症兒童的世界，提供獨特的療癒與連結體驗。",
       "source_name": "自由時報-自由潛水",
       "source_url": "https://news.ltn.com.tw/topic/%E8%87%AA%E7%94%B1%E6%BD%9B%E6%B0%B4",
-      "category": "本週情報",
-      "emoji": "🌊"
-    },
-    {
-      "title": "自由潛水正式納入 2026 年全民運動會項目",
-      "summary": "運動部已正式發文確認自由潛水將納入 2026 年全民運動會競賽項目。這項決策是在多位民代積極協調下成功促成，對台灣自由潛水運動發展具有里程碑意義。",
-      "source_name": "自由時報-自由潛水",
-      "source_url": "https://news.ltn.com.tw/topic/%E8%87%AA%E7%94%B1%E6%BD%9B%E6%B0%B4",
-      "category": "本週情報",
-      "emoji": "🌊"
-    },
-    {
-      "title": "出國潛水小費與帛琉防曬罰款提醒",
-      "summary": "最新資訊涵蓋了出國潛水小費的 5 個主要國家行情，並特別指出帛琉對部分防曬用品處以 1000 美元罰款。",
-      "source_name": "潛進台灣 Taiwan Dive In",
-      "source_url": "https://www.taiwan-diving.org/",
       "category": "本週情報",
       "emoji": "🌊"
     }
